@@ -1,0 +1,8 @@
+[32m[PASS][0m login form opens
+[31m[FAIL][0m checkout button missing
+[1;33m[WARN][0m slow response: 2.4s
+[38;5;214m[256-color orange][39m retrying
+[38;2;80;160;255m[truecolor blue][0m done
+[4munderlined[0m and [1mbold[0m text
+literal markup: <b>not bold</b> &amp; &lt;script&gt;alert(1)&lt;/script&gt;
+plain line without codes

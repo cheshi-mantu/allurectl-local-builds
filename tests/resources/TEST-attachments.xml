@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="demo.AttachmentsSuite" tests="1" failures="0" errors="0" skipped="0" time="0.42">
+  <testcase classname="demo.AttachmentsSuite" name="linksScreenshotFromStdout" time="0.42">
+    <system-out><![CDATA[Opening login page...
+Taking screenshot [[ATTACHMENT|screenshot.png]]
+Done]]></system-out>
+  </testcase>
+</testsuite>

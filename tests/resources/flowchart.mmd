@@ -1,0 +1,5 @@
+flowchart LR
+    A[Start] --> B{Check}
+    B -->|valid| C[Done]
+    B -->|invalid| D[Retry]
+    D --> B
