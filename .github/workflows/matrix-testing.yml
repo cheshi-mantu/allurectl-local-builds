@@ -1,4 +1,4 @@
-name: matrix testing
+name: alluirectl local builds
 
 on:
   # pull_request:
